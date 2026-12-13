@@ -17,7 +17,7 @@ and readable at a glance.
 
 ## How it works
 
-`main.py` writes that single line to `/output/entry.txt` (58 characters,
+`main.py` writes that single line to `/output/entry.txt` (57 characters,
 one line, inside the 1–140 character gate).
 
 ```sh
